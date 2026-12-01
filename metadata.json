@@ -2,5 +2,7 @@
   "name": "Voxel Grass Block Studio",
   "description": "Interactive 3D procedural Grass Block generator built with Three.js, featuring 16x16 CanvasTexture pixels, PBR bump mapping, biome presets, and particle physics.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

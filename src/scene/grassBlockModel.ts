@@ -77,21 +77,21 @@ export function buildGrassBlockModel(
 
   const turfTopMat = biome.isSnowy
     ? new THREE.MeshPhysicalMaterial({
-        map: textures.topColor,
-        bumpMap: textures.topBump,
-        bumpScale: 0.022,
-        roughness: 0.42,
-        metalness: 0.02,
-        clearcoat: 0.38,
-        clearcoatRoughness: 0.28,
-      })
+      map: textures.topColor,
+      bumpMap: textures.topBump,
+      bumpScale: 0.022,
+      roughness: 0.42,
+      metalness: 0.02,
+      clearcoat: 0.38,
+      clearcoatRoughness: 0.28,
+    })
     : new THREE.MeshStandardMaterial({
-        map: textures.topColor,
-        bumpMap: textures.topBump,
-        bumpScale: 0.02,
-        roughness: 0.78,
-        metalness: 0.05,
-      });
+      map: textures.topColor,
+      bumpMap: textures.topBump,
+      bumpScale: 0.02,
+      roughness: 0.78,
+      metalness: 0.05,
+    });
   disposableMaterials.push(turfTopMat);
 
   const turfSideMat = new THREE.MeshStandardMaterial({

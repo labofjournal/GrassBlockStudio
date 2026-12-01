@@ -132,9 +132,8 @@ export default function App() {
 
   return (
     <main
-      className={`relative w-screen h-screen overflow-hidden select-none transition-colors duration-300 ${
-        isLight ? 'bg-[#c5e1f5] text-slate-900' : 'bg-[#0c1118] text-slate-100'
-      }`}
+      className={`relative w-screen h-screen overflow-hidden select-none transition-colors duration-300 ${isLight ? 'bg-[#c5e1f5] text-slate-900' : 'bg-[#0c1118] text-slate-100'
+        }`}
     >
       {/* Full-Bleed 3D Viewport */}
       <GrassBlockViewport
@@ -156,9 +155,8 @@ export default function App() {
           {appTitle}
         </h1>
         <p
-          className={`mt-0.5 flex flex-wrap items-center gap-2 text-xs font-mono tabular-nums ${
-            isLight ? 'text-slate-700/85' : 'text-slate-300/75'
-          }`}
+          className={`mt-0.5 flex flex-wrap items-center gap-2 text-xs font-mono tabular-nums ${isLight ? 'text-slate-700/85' : 'text-slate-300/75'
+            }`}
         >
           <span>16×16 Procedural Voxel</span>
           <span aria-hidden="true">·</span>
@@ -176,9 +174,8 @@ export default function App() {
 
       {/* Unified Collapsible Bottom Control Dock */}
       <div
-        className={`fixed bottom-5 left-1/2 -translate-x-1/2 z-20 w-[min(920px,94vw)] transition-transform duration-300 ease-out ${
-          dockCollapsed ? 'translate-y-[calc(100%+24px)]' : 'translate-y-0'
-        }`}
+        className={`fixed bottom-5 left-1/2 -translate-x-1/2 z-20 w-[min(920px,94vw)] transition-transform duration-300 ease-out ${dockCollapsed ? 'translate-y-[calc(100%+24px)]' : 'translate-y-0'
+          }`}
       >
         {/* Collapse / Expand Handle attached cleanly to top edge of dock */}
         <div className="flex justify-center mb-2">
@@ -223,9 +220,8 @@ export default function App() {
                       type="button"
                       onClick={() => handleSelectBiome(biome.id)}
                       aria-pressed={selected}
-                      className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${
-                        selected ? btnActive : btnInactive
-                      }`}
+                      className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${selected ? btnActive : btnInactive
+                        }`}
                     >
                       <span
                         className="w-2.5 h-2.5 rounded-[3px] border border-black/20 shrink-0"
@@ -271,9 +267,8 @@ export default function App() {
                     soundEngine.playUiSwitch();
                   }}
                   aria-pressed={autoRotate}
-                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${
-                    autoRotate ? btnActive : btnInactive
-                  }`}
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${autoRotate ? btnActive : btnInactive
+                    }`}
                 >
                   <RotateCw className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Auto-Rotate</span>
@@ -286,9 +281,8 @@ export default function App() {
                     soundEngine.playUiSwitch();
                   }}
                   aria-pressed={floating}
-                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${
-                    floating ? btnActive : btnInactive
-                  }`}
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${floating ? btnActive : btnInactive
+                    }`}
                 >
                   <Waves className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Float</span>
@@ -301,9 +295,8 @@ export default function App() {
                     soundEngine.playUiSwitch();
                   }}
                   aria-pressed={showFlora}
-                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${
-                    showFlora ? btnActive : btnInactive
-                  }`}
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${showFlora ? btnActive : btnInactive
+                    }`}
                 >
                   <Sprout className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Flora</span>
@@ -316,9 +309,8 @@ export default function App() {
                     soundEngine.playUiSwitch();
                   }}
                   aria-pressed={showParticles}
-                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${
-                    showParticles ? btnActive : btnInactive
-                  }`}
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-emerald-400 ${showParticles ? btnActive : btnInactive
+                    }`}
                 >
                   <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Fireflies</span>
@@ -349,9 +341,8 @@ export default function App() {
 
               <div className="flex items-center gap-1.5">
                 <span
-                  className={`hidden md:inline text-[11px] mr-1.5 ${
-                    isLight ? 'text-slate-600' : 'text-slate-400'
-                  }`}
+                  className={`hidden md:inline text-[11px] mr-1.5 ${isLight ? 'text-slate-600' : 'text-slate-400'
+                    }`}
                 >
                   Click block to bounce · Drag to orbit
                 </span>
