@@ -40,6 +40,11 @@ export default function App() {
 
   const isLight = atmosphere === 'sky';
   const currentBiome = BIOMES[biomeId];
+  const appTitle = import.meta.env.VITE_APP_TITLE || 'Voxel Grass Block Studio';
+
+  useEffect(() => {
+    document.title = appTitle;
+  }, [appTitle]);
 
   useEffect(() => {
     soundEngine.muted = muted;
@@ -148,7 +153,7 @@ export default function App() {
       {/* Top-Left Editorial Title & Quiet Metadata */}
       <header className="pointer-events-none fixed top-5 left-6 z-10 max-w-md">
         <h1 className="font-display text-lg sm:text-xl font-semibold tracking-tight leading-snug">
-          Grass Block Studio
+          {appTitle}
         </h1>
         <p
           className={`mt-0.5 flex flex-wrap items-center gap-2 text-xs font-mono tabular-nums ${
